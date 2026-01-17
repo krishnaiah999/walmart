@@ -1,0 +1,26 @@
+# Walmart Product Scraper - Advanced Python Libraries
+# Install with: pip install -r requirements.txt
+
+# Async HTTP Client
+aiohttp>=3.9.0  # Async HTTP client for concurrent requests
+aiofiles>=23.2.0  # Async file operations
+
+# HTTP Client with Anti-Bot Protection (Fallback)
+curl-cffi>=0.5.10  # Modern HTTP client with browser impersonation
+
+# Data Validation and Type Safety
+pydantic>=2.5.0  # Data validation using Python type annotations
+
+# Advanced Logging
+loguru>=0.7.2  # Powerful logging library with better formatting
+
+# HTTP Requests (Fallback - for sync operations)
+requests>=2.31.0  # Standard HTTP library
+
+# Data Processing (for CSV/Excel export)
+pandas>=2.1.0  # Data analysis and CSV export
+openpyxl>=3.1.0  # Excel file support for pandas
+
+# Environment Variables (Optional)
+python-dotenv>=1.0.0  # Load environment variables from .env file
+
